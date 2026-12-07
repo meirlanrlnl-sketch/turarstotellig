@@ -2,6 +2,10 @@
 
 Жанатаев Тұрардың 15 апталық академиялық е-портфолиосы. Cinematic Editorial Portfolio — Premium Dark Design.
 
+Live website: https://meirlanrlnl-sketch.github.io/turarstotellig/
+
+GitHub repository: https://github.com/meirlanrlnl-sketch/turarstotellig
+
 ## Ашу
 
 VS Code-та осы `turarstotellig` папкасын ашып, Live Server кеңейтімімен `index.html` файлын іске қосыңыз. Немесе осы папкадағы терминалда:
@@ -86,7 +90,7 @@ HTML5, CSS3, vanilla JavaScript. Google Fonts интернет бар кезде
 
 Google Chrome with Playwright verified the landing CTA, all 15 week pages, previous/next boundaries, search and empty results, categories, grid/timeline switching and URL persistence, mobile navigation and Escape, image lightbox, missing PDF/video/audio handling, document download, and final-project actions with temporary browser-only fixtures. No example completed assignments or test media were saved. No JavaScript page errors were reported. Core features also passed with external CDNs blocked and reduced motion enabled.
 
-The initial baseline contained no student files. The 12 imported PDF/DOCX assignments have since been checked as described below. MP4, MP3, PPTX and YouTube content has not been added or individually validated in this import. The website is saved locally and has not been deployed to GitHub Pages.
+The initial baseline contained no student files. The 12 imported PDF/DOCX assignments have since been checked as described below. MP4, MP3, PPTX and YouTube content has not been added or individually validated in this import. The website is published using GitHub Pages from the main branch root. To update it, commit and push changes to main.
 
 Responsive checks passed across all six page templates at 320, 375, 390, 768, 1024, and 1440 pixels without horizontal overflow.
 
