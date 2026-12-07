@@ -2,7 +2,9 @@
 
 Жанатаев Тұрардың 15 апталық академиялық е-портфолиосы. Cinematic Editorial Portfolio — Premium Dark Design.
 
-Live website: https://meirlanrlnl-sketch.github.io/turarstotellig/
+Live website (Vercel): https://turar-portfolio.vercel.app
+
+GitHub Pages mirror: https://meirlanrlnl-sketch.github.io/turarstotellig/
 
 GitHub repository: https://github.com/meirlanrlnl-sketch/turarstotellig
 
@@ -116,3 +118,7 @@ Responsive checks passed across all six page templates at 320, 375, 390, 768, 10
 Weeks 04, 07 and 13 are marked in progress because their supplied files still include unfilled placeholders (source credits, story topic, or author name). Those placeholders were not rewritten. Weeks 06, 08, 12, 14 and 15 have no supplied assignment files. No grades or assessment outcomes are implied by portfolio status.
 
 PDF conversion used macOS textutil and Chrome print after Word and Pages automation did not respond. Paragraph styling, tables and hyperlinks were retained where supported; PDFs were checked for source text and page clipping.
+
+## Vercel
+
+The static site is configured in `vercel.json`. The production project is `turar-portfolio`, with the requested URL `https://turar-portfolio.vercel.app`. No build command or backend is needed. The GitHub repository is connected to Vercel, so pushes to main trigger production deployments. GitHub Pages continues to serve the same static source.
